@@ -72,3 +72,22 @@ footer {
     margin-top: 20px;
 }
 
+/* Banner de bienvenida */
+.banner {
+    background: url("images/banner.jpg") no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.banner h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 1.2rem;
+}
+
