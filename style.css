@@ -5,6 +5,7 @@ body {
     padding: 0;
     background-color: #f4f4f4;
     color: #333;
+    transition: background 0.3s, color 0.3s;
 }
 
 header {
@@ -12,6 +13,7 @@ header {
     color: white;
     padding: 20px;
     text-align: center;
+    position: relative;
 }
 
 header nav a {
@@ -24,7 +26,54 @@ header nav a:hover {
     text-decoration: underline;
 }
 
-/* ======== BANNER CON OVERLAY ======== */
+/* ✅ Switch Dark Mode */
+.switch {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: inline-block;
+    width: 50px;
+    height: 25px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ff6600;
+    transition: 0.4s;
+    border-radius: 25px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+/* Cuando está activado */
+input:checked + .slider {
+    background-color: #444;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+/* ======== BANNER ======== */
 .banner {
     position: relative;
     background: url('https://picsum.photos/1200/400?tech') no-repeat center/cover;
@@ -35,6 +84,7 @@ header nav a:hover {
     margin: 20px auto;
     max-width: 1200px;
     overflow: hidden;
+    transition: background 0.3s;
 }
 
 .banner .overlay {
@@ -51,7 +101,6 @@ header nav a:hover {
     z-index: 1;
 }
 
-/* ✅ BOTÓN CTA */
 .btn-cta {
     display: inline-block;
     margin-top: 15px;
@@ -75,6 +124,7 @@ main {
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
     padding: 20px;
+    transition: background 0.3s;
 }
 
 article {
@@ -82,6 +132,7 @@ article {
     padding: 15px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s, color 0.3s;
 }
 
 article img {
@@ -96,6 +147,7 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 20px;
+    transition: background 0.3s;
 }
 
 .contacto {
@@ -154,6 +206,24 @@ footer {
         transform: translateY(0);
     }
 }
+
+/* ======== DARK MODE (solo CSS con checkbox) ======== */
+#dark-mode-toggle:checked ~ main,
+#dark-mode-toggle:checked ~ footer,
+#dark-mode-toggle:checked ~ .banner {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+#dark-mode-toggle:checked ~ main article {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+#dark-mode-toggle:checked ~ footer {
+    background: #111;
+}
+
 
 
 
