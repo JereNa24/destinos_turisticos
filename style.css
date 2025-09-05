@@ -43,12 +43,30 @@ header nav a:hover {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.5); /* oscurece */
+    background: rgba(0, 0, 0, 0.5);
 }
 
 .banner-texto {
     position: relative;
     z-index: 1;
+}
+
+/* ✅ BOTÓN CTA */
+.btn-cta {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #ff6600;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-cta:hover {
+    background: #e65c00;
+    transform: scale(1.05);
 }
 
 /* ======== ARTÍCULOS ======== */
@@ -111,6 +129,7 @@ footer {
 .contacto button:hover {
     background: #e65c00;
 }
+
 
 
 
