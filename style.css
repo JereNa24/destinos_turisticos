@@ -64,7 +64,6 @@ header nav a:hover {
     border-radius: 50%;
 }
 
-/* Cuando está activado */
 input:checked + .slider {
     background-color: #444;
 }
@@ -76,7 +75,7 @@ input:checked + .slider:before {
 /* ======== BANNER ======== */
 .banner {
     position: relative;
-    background: url('https://picsum.photos/1200/400?tech') no-repeat center/cover;
+    background: url('https://picsum.photos/1200/400?travel') no-repeat center/cover;
     color: white;
     text-align: center;
     padding: 80px 20px;
@@ -140,7 +139,6 @@ article img {
     border-radius: 10px;
 }
 
-/* ✅ Efecto hover en artículos */
 article:hover {
     transform: scale(1.05);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
@@ -213,7 +211,7 @@ footer {
     }
 }
 
-/* ======== DARK MODE (solo CSS con checkbox) ======== */
+/* ======== DARK MODE ======== */
 #dark-mode-toggle:checked ~ main,
 #dark-mode-toggle:checked ~ footer,
 #dark-mode-toggle:checked ~ .banner {
@@ -229,6 +227,7 @@ footer {
 #dark-mode-toggle:checked ~ footer {
     background: #111;
 }
+
 
 
 
